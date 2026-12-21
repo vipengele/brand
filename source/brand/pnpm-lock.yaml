@@ -182,8 +182,8 @@ importers:
         specifier: ^0.9.12
         version: 0.9.12
       opentype.js:
-        specifier: ^2.0.0
-        version: 2.0.0
+        specifier: ^2.0.2
+        version: 2.0.2
 
 packages:
 
@@ -358,8 +358,8 @@ packages:
     resolution: {integrity: sha512-5AXjrcMClTryPe9LgZrygpB1lj7s0S9E0+W+AHaVKAVyHanafK86iPSvG5xHVSp/jC+VH1UXu0TAEmY279xH7A==}
     engines: {node: '>=14.6'}
 
-  opentype.js@2.0.0:
-    resolution: {integrity: sha512-kCyjv6xdDY1W/jLWZ/L3QhhTlKUqDZMQ5+Jdlw12b3dXkKNpYBqqlMMj0YDQPShWFTMwgZI1hG14kN3XUDSg/A==}
+  opentype.js@2.0.2:
+    resolution: {integrity: sha512-LliKRkSHBh8+muxnIv+d+C09WDH8KOJWttdsbRDpekgfSet0KkhbVVFPci+W8D+ijV52VhPvTipL+6FuYL0F+w==}
     hasBin: true
 
   turbo@2.11.14:
@@ -474,7 +474,7 @@ snapshots:
 
   '@xmldom/xmldom@0.9.12': {}
 
-  opentype.js@2.0.0: {}
+  opentype.js@2.0.2: {}
 
   turbo@2.11.14:
     optionalDependencies:
