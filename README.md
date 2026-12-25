@@ -16,6 +16,10 @@ One repo per language holds **projects**, each a self-contained pnpm workspace u
 `source/<project>/` whose packages share one version and release on one tag `<project>@vX.Y.Z`.
 This repo is the brand's, and holds one project.
 
+[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) maps the build and its invariants, and
+[`docs/THREAT_MODEL.md`](docs/THREAT_MODEL.md) says what is trusted. Report a vulnerability through
+[`SECURITY.md`](SECURITY.md).
+
 ## Commands (run from `source/brand`)
 
 ```bash
