@@ -63,7 +63,12 @@ wrote it. Forks, issue text and anything fetched from the network are untrusted 
 
 Opaque internal IDs may be logged, IP addresses may be in server logs and audit records, and a request or
 user object only when redacted. Credentials, session and reset tokens, and contact details such as email
-addresses never are. The build scripts print file names and errors.
+addresses never are.
+
+An API method that takes an ID assumes the ID is opaque, and so safe to log. Passing a contact detail as an
+ID is the caller's error.
+
+The build scripts print file names and errors.
 
 ## Accepted risks
 
@@ -72,6 +77,7 @@ addresses never are. The build scripts print file names and errors.
 | A compromised build tool could alter the published artwork, because nothing checks the content of the generated files | the output is images, and the guards are proportionate to that | all four stay: the seven-day wait on new versions, the locked dependency list, no fall in trust evidence, and no publish credential in the build job |
 | CI runs the owner's own tools at moving versions, such as `gt@v5` | they have the same owner as this repository | the owner stays the same, and every third-party action or download is pinned |
 | Minor and patch dependency updates merge without a person reading them | the wait gives a bad release time to be noticed | the waiting period and the passing checks stay, and a major update needs a person |
+| Once added, a dependency is trusted in every job, its install scripts included, even where a job publishes or signs | adding a dependency means vetting it | it was vetted when it was added |
 
 ## Judging a finding
 
